@@ -1,0 +1,4 @@
+venv\Scripts\activate
+(venv) \Desktop\TRAVEL\travel_ai_project>uvicorn backend.main:app --reload
+(venv) \Desktop\TRAVEL\travel_ai_project>streamlit run frontend/app.py
+Desktop\TRAVEL\travel_ai_project\backend>tree /F
